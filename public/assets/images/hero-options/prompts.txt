@@ -1,0 +1,17 @@
+Built-in ImageGen
+
+Shared prompt
+Create a high-resolution ultra-wide 3:1 panoramic hero background photograph for Think Art Press, a charcoal and cyan editorial website inviting artists to submit their artwork. The left 44% is very dark near-black charcoal, naturally shadowed and visually quiet for overlay text and CTA, no visible objects there. Concentrate the story on the right side, keep the main subject within 57–83% of width and away from top and bottom edges to tolerate a responsive crop, with expressive artwork still visible around them. Realistic fine art magazine photography, subtle cyan accents, richly colored original artwork, good tonal separation. No text, lettering, logos, typography, buttons, borders, collage frames or watermark.
+
+studio-portrait
+An emerging South Asian painter in a charcoal work apron holds a finished, vivid abstract canvas toward camera with a proud, welcoming expression, in a working studio. Warm natural highlights, hints of cobalt, vermilion and turquoise. Keep the artisan and canvas clearly legible with one focal group. Aspirational and authentic.
+
+open-studio
+Three artists of different ages and backgrounds gather around a large pale studio table in a candid moment, sharing a vibrant print, a small sculpture and a sketchbook. All three cluster on the right of the frame, unobstructed, with the nearest artist holding up their work. Mood of belonging, collaborative and editorial, cooler studio lighting with subtle cyan and warm orange art.
+
+artwork-closeup
+Tactile close-up of paint-stained hands carefully lifting a bold nearly finished abstract mixed-media canvas with lush ultramarine, cyan and copper pigments beside brushes on a studio bench. No visible faces. Right side is richly detailed and lit from above. The agency and craft of the maker are central, with a cohesive strong diagonal composition.
+
+
+young-artists
+Generate a polished photorealistic editorial website hero banner, ultra-wide 3:1, for Think Art Press, inviting young artists to submit their work. On the right half of the image, an elementary-age child about 9 and a teenager about 15 proudly present their own artwork at an inviting community art studio. The child holds a vibrantly colored imaginative drawing of a bird and flowers, the teen holds a sophisticated teal and orange mixed-media landscape, both fully clothed in casual art-studio clothes with aprons and smiling naturally. Show both ages distinctly and keep both faces and both works legible, grouped between 54% and 89% of image width, faces away from top and bottom for mobile cropping. Lighting warm and natural, real art supplies at far right, cyan accents, rich but balanced colors. Left 43% almost black charcoal, low texture, naturally shadowed and empty for white headline and cyan CTA. No text, logos, typography, buttons, borders or watermark.
